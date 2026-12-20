@@ -53,7 +53,7 @@ This repository integrates two quantitative analytical pillars in applied palyno
 ## Part B: Quantitative Palynotaxonomy of *Indigofera* L.
 
 ### Hierarchical Cluster Dendrogram (`17 Indigofera Species`)
-![Dendrogram for the 17 Indigofera Species Studied](./Dendrogram_for_the_17_Indigofera_Species_Studied.png)
+![Dendrogram for the 17 Indigofera Species Studied](./Dendrogram_for_the_17_Indigofera_Species_Studied%20(1).png)
 
 * **Morphometric & Statistical Validation:** Evaluated Polar axis (`P`), Equatorial diameter (`E`), and `P/E` shape ratios across **17 voucher-backed *Indigofera* species** (680 pollen grains measured at `100X` oil immersion), confirming strong allometric scaling (**`R² = 0.893`**) and statistically significant three-cluster separation on Polar and Equatorial axes (`Tukey HSD, p < 0.05`).
 * **Pollen Shape & Amb Symmetry:** Fifteen species exhibited **prolate spheroidal** pollen while *I. circinella* and *I. tanganyikensis* were **prolate**; amb views separated taxa into **angular-straight** (7 species), **angular-convex** (*I. tanganyikensis*), **sub-angular** (4 species), and **circular** (5 species) classes.
