@@ -42,7 +42,7 @@ This repository integrates two quantitative analytical pillars in applied palyno
 | **KA-S1-DE** | *Croton* Honey | Light amber (`5.0`) | `4.0` / `4.2` | Warm/Subtle (*Beeswax*) | `6.2` / `5.0` | `4.0` | `1.0` | `1` (Very fine) |
 
 ### Two-Step Cluster Predictor Importance & Friedman Variance
-![Two-Step Cluster Analysis Predictor Importance for Organoleptic Characteristics of Unifloral Honeys](./Two_Step_Cluster_Predictor_Importance_for_Organoleptic_Characteristics.png)
+![Two-Step Cluster Analysis Predictor Importance for Organoleptic Characteristics of Unifloral Honeys](./Screenshot_20261220_145818.jpg)
 
 * **Regulatory Compliance (`Codex Alimentarius 2001` & `COMESA 002:2004`):** All unifloral batches exhibited normal visual color grades, low acidity (`0.0–2.0`), and zero fermentation or burnt/caramelized processing defects.
 * **Friedman's Repeated Analysis of Variance (`N = 12, df = 7, χ² = 14.07, LSD = 23.52`):** Revealed significant differences across unifloral honeys in **Fluidity** (`Q = 645.46`), **Acidity** (`Q = 310.00`), **Texture/Graininess** (`Q = 292.00`), **Aroma Intensity** (`Q = 239.50`), **Colour Intensity** (`Q = 142.18`), **Aroma Aftertaste** (`Q = 122.57`), **Odour Intensity** (`Q = 36.68`), and **Sweetness Intensity** (`Q = 33.89`).
